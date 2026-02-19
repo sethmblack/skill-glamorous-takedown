@@ -3,8 +3,8 @@ name: glamorous-takedown
 description: Deliver cutting social observations while maintaining elegant, sophisticated presentation—creating comedic tension through the contrast between refined delivery and brutal honesty.
 license: MIT
 metadata:
+  version: 1.0.4096
   author: sethmblack
-  version: 1.0.4095
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
