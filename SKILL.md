@@ -4,7 +4,8 @@ description: Deliver cutting social observations while maintaining elegant, soph
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.1
+  version: 1.0.4095
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
 - comedy
